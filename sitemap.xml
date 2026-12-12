@@ -1,45 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- TODO: replace https://laneige-lip-sleeping-mask.example.com with the live domain before deploying. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://laneige-lip-sleeping-mask.example.com/index.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://laneigemask.vercel.app/index.html</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://laneige-lip-sleeping-mask.example.com/laneige-vs-vaseline.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://laneigemask.vercel.app/laneige-vs-vaseline.html</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://laneige-lip-sleeping-mask.example.com/laneige-vs-summer-fridays.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://laneigemask.vercel.app/laneige-vs-summer-fridays.html</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://laneige-lip-sleeping-mask.example.com/which-flavour.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://laneigemask.vercel.app/which-flavour.html</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://laneige-lip-sleeping-mask.example.com/how-to-use.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://laneigemask.vercel.app/how-to-use.html</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://laneige-lip-sleeping-mask.example.com/is-it-worth-24.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://laneigemask.vercel.app/is-it-worth-24.html</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://laneige-lip-sleeping-mask.example.com/how-long-does-it-last.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://laneigemask.vercel.app/how-long-does-it-last.html</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
